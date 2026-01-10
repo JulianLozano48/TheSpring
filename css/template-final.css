@@ -63,9 +63,11 @@ margin-bottom: 15px;
 
 /* Nuestros servicios */
 .service-modal {
+    border: none;
+    box-shadow: none;
     position: fixed;
     inset: 0;
-    background: rgba(0,0,0,.65);
+    background: rgba(30, 157, 173, 0.384);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -110,30 +112,28 @@ margin-bottom: 15px;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 22px 28px;
+    margin-bottom: 10px;
 }
 
 .modal-header h2 {
-    font-size: 1.5rem;
+    font-size: 2.5rem;
     font-weight: 600;
+    color: #043441;
 }
 
 .close-modal {
     font-size: 26px;
     cursor: pointer;
-    color: #45484d;
+    color: #1a1a1b;
 }
 
 .modal-desc {
-    padding: 18px 28px;
-    color: #475569;
+    color: #03250b;
 }
 
 .modal-tabs {
     display: flex;
     gap: 10px;
-    padding: 10px 28px;
-    border-bottom: 0px solid #e5e7eb;
 }
 
 .modal-tab {
@@ -155,14 +155,13 @@ margin-bottom: 15px;
 .modal-gallery {
     overflow: hidden;
     width: 100%;
-    position: relative;
 }
 
 .gallery-track {
     display: flex;
     gap: 16px;
     width: max-content;
-    animation: scrollSlider 5s linear infinite;
+    will-change: transform;
 }
 
 .gallery-track img {
@@ -180,13 +179,36 @@ margin-bottom: 15px;
     border-radius: 12px;
 }
 
-@keyframes scrollSlider {
-    from {
-        transform: translateX(0);
-    }
-    to {
-        transform: translateX(-50%);
-    }
+.floor-desc {
+    color: #1b4238;
+    font-size: .95rem;
+    line-height: 1.5;
+    opacity: 0;
+    transform: translateY(6px);
+    padding-top: 18px 28px;
+    transition: opacity .4s ease, transform .4s ease;
+}
+
+.floor-desc.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.space-summary {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 13px;
+    padding: 18px 0px;
+}
+
+.space-summary span {
+    background: #94d8aea6;
+    color: #03250b;
+    padding: 6px 5px;
+    border-radius: 20px;
+    white-space: nowrap;
+    font-weight: 500;
 }
 
 .info-text p {
@@ -220,6 +242,18 @@ text-align: justify;
 /* Responsive */
 @media (max-width: 900px) {
     .info-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .space-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .space-list {
         grid-template-columns: 1fr;
     }
 }
