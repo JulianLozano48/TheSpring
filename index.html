@@ -28,6 +28,7 @@
             object-fit: fill;
         }
     </style>
+
 </head>
 
     <body>
@@ -363,38 +364,57 @@
                     <p>Comodidad y confort adecuados para ti</p>
                 </div>
                 <div class="services-cards">
-                    <article class="services-card">
+                    <article class="services-card" data-service="estadia">
                         <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f">
                         <div class="services-overlay">
                             <div class="services-content">
                                 <h3>Estadia</h3>
                                 <p>Interfaces modernas y optimizadas.</p>
-                                <a href="#">Ver más</a>
+                                <span class="ver-mas">Ver más</span>
                             </div>
                         </div>
                     </article>
-                    <article class="services-card">
+                    <article class="services-card" data-service="pasadias">
                         <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c">
                         <div class="services-overlay">
                             <div class="services-content">
                                 <h3>Pasadias</h3>
                                 <p>Código limpio y escalable.</p>
-                                <a href="#">Ver más</a>
+                                <span class="ver-mas">Ver más</span>
                             </div>
                         </div>
                     </article>
-                    <article class="services-card">
+                    <article class="services-card" data-service="eventos">
                         <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
                         <div class="services-overlay">
                             <div class="services-content">
                                 <h3>Eventos</h3>
                                 <p>Estrategias que generan resultados.</p>
-                                <a href="#">Ver más</a>
+                                <span class="ver-mas">Ver más</span>
                             </div>
                         </div>
                     </article>
                 </div>
             </section>
+
+            <div class="service-modal" id="serviceModal">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2 id="modalTitle">Estadía</h2>
+                        <span class="close-modal">&times;</span>
+                    </div>
+
+                    <p id="modalDesc" class="modal-desc">
+                        Espacios diseñados para el descanso y la tranquilidad.
+                    </p>
+
+                    <div class="modal-tabs" id="modalTabs"></div>
+
+                    <div class="modal-gallery">
+                        <div class="gallery-track"></div>
+                    </div>
+                </div>
+            </div>
 
             <!-- Info Contacto -->
             <section class="contact-section">
@@ -468,13 +488,7 @@
     </footer>
 
     <!-- load JS files -->
-    <script src="js/jquery-1.11.3.min.js"></script>
-    <script src="js/popper.min.js"></script>
-    <script src="js/bootstrap.min.js"></script>
-    <script src="js/datepicker.min.js"></script>
-    <script src="js/jquery.singlePageNav.min.js"></script>
-    <script src="slick/slick.min.js"></script>
-    <script src="js/jquery.scrollTo.min.js"></script>
+    <script src="js/main.js"></script>
                
 
 </body>
